@@ -1,0 +1,185 @@
+
+/* ================= HERO ================= */
+
+.baking-hero {
+  position: relative;
+  min-height: 85vh;
+  background-color: #3e2723;
+  background-image: url("../../public/baking-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.baking-hero-overlay {
+  width: 100%;
+  min-height: 85vh;
+  background: linear-gradient(
+    rgba(40, 20, 10, 0.45),
+    rgba(40, 20, 10, 0.75)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 20px;
+}
+
+.baking-hero-title {
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.baking-hero-subtitle {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.baking-back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 10;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.baking-back-btn:hover {
+  background: white;
+  color: #795548;
+}
+
+/* ================= BUTTONS ================= */
+
+.baking-btn {
+  background: #d4a373;
+  color: #3e2723;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.baking-btn:hover {
+  background: #795548;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(121, 85, 72, 0.3);
+}
+
+/* ================= ABOUT ================= */
+
+.about-baking {
+  background: #fffaf2;
+}
+
+.about-baking img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.baking-section-heading {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  color: #6d4c41;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.baking-section-text {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.9;
+}
+
+/* ================= SERVICES ================= */
+
+.baking-services {
+  background: #f5ebe0;
+}
+
+.baking-card {
+  background: #ffffff;
+  height: 100%;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #e6d5c3;
+  box-shadow: 0 5px 20px rgba(109, 76, 65, 0.08);
+  transition: all 0.35s ease;
+}
+
+.baking-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4a373;
+  box-shadow: 0 15px 35px rgba(109, 76, 65, 0.18);
+}
+
+.baking-service-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.baking-card:hover .baking-service-icon {
+  transform: scale(1.15);
+}
+
+.baking-card h4 {
+  font-family: Georgia, serif;
+  color: #6d4c41;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.baking-card p {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .baking-hero,
+  .baking-hero-overlay {
+    min-height: 75vh;
+  }
+
+  .baking-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .baking-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .baking-section-heading {
+    font-size: 2rem;
+  }
+
+  .baking-back-btn {
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    padding: 9px 15px;
+  }
+}

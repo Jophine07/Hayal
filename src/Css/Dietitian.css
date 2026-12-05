@@ -1,0 +1,182 @@
+
+/* ================= HERO ================= */
+
+.dietitian-hero {
+  position: relative;
+  min-height: 85vh;
+  background-color: #1b4332;
+  background-image: url("../../public/dietitian-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dietitian-hero-overlay {
+  width: 100%;
+  min-height: 85vh;
+  background: linear-gradient(
+    rgba(15, 40, 25, 0.45),
+    rgba(15, 40, 25, 0.75)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 20px;
+}
+
+.dietitian-hero-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.dietitian-hero-subtitle {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.dietitian-back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 10;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.dietitian-back-btn:hover {
+  background: white;
+  color: #2d6a4f;
+}
+
+/* ================= BUTTONS ================= */
+
+.dietitian-btn {
+  background: #95d5b2;
+  color: #1b4332;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dietitian-btn:hover {
+  background: #2d6a4f;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(45, 106, 79, 0.3);
+}
+
+/* ================= ABOUT ================= */
+
+.about-dietitian {
+  background: #f8fcf5;
+}
+
+.about-dietitian img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.dietitian-section-heading {
+  font-size: 2.5rem;
+  color: #2d6a4f;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.dietitian-section-text {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.9;
+}
+
+/* ================= SERVICES ================= */
+
+.dietitian-services {
+  background: #e9f5ec;
+}
+
+.dietitian-card {
+  background: #ffffff;
+  height: 100%;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #d8eadc;
+  box-shadow: 0 5px 20px rgba(45, 106, 79, 0.08);
+  transition: all 0.35s ease;
+}
+
+.dietitian-card:hover {
+  transform: translateY(-10px);
+  border-color: #74c69d;
+  box-shadow: 0 15px 35px rgba(45, 106, 79, 0.18);
+}
+
+.dietitian-service-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.dietitian-card:hover .dietitian-service-icon {
+  transform: scale(1.15);
+}
+
+.dietitian-card h4 {
+  color: #2d6a4f;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.dietitian-card p {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .dietitian-hero,
+  .dietitian-hero-overlay {
+    min-height: 75vh;
+  }
+
+  .dietitian-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .dietitian-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .dietitian-section-heading {
+    font-size: 2rem;
+  }
+
+  .dietitian-back-btn {
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    padding: 9px 15px;
+  }
+}

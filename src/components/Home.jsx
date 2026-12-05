@@ -37,7 +37,7 @@ export default function Home() {
               </Link>
             </div>
             <h1 className="brand-title animate-fade-up">
-              HAYAL EVENTS
+              HAYAL
             </h1>
 
             <p className="brand-tagline animate-fade-up delay-1">
@@ -82,83 +82,120 @@ export default function Home() {
       Premium solutions tailored for every celebration.
     </p>
 
-   <div className="mt-3">
-  <p className="services-note text-center">
-    Premium and personalized services are available exclusively for clients who have booked with 
-    <span className="brand-highlight"> HAYAL EVENTS</span>.
-  </p>
-</div>
+    <div className="mt-3">
+      <p className="services-note text-center">
+        Premium and personalized services are available exclusively for clients who have booked with
+        <span className="brand-highlight"> HAYAL EVENTS</span>.
+      </p>
+    </div>
 
     {/* ROW 1 */}
     <div className="row g-4 mt-4 justify-content-center">
 
-      <div className="col-12 col-md-4">
-        <div className="service-box animate-card">
-          <div className="service-icon">🏢</div>
-          <h5>Corporate Events</h5>
-          <p>Conferences, meetings, and product launches.</p>
-        </div>
-      </div>
-
-      <div className="col-12 col-md-4">
-        <div className="service-box animate-card delay-1">
-          <div className="service-icon">💍</div>
-          <h5>Weddings</h5>
-          <p>Elegant wedding planning tailored to your vision.</p>
-        </div>
-      </div>
-
-      <div className="col-12 col-md-4">
-        <div className="service-box animate-card delay-2">
-          <div className="service-icon">🎉</div>
-          <h5>Social Events</h5>
-          <p>Birthdays, parties, and private celebrations.</p>
-        </div>
-      </div>
-
-    </div>
-
-    {/* ROW 2 */}
-    <div className="row g-4 mt-3 justify-content-center">
-
      <div className="col-12 col-md-4">
+  <div className="service-box animate-card">
+    <div className="service-icon">🏢</div>
+
+    <h5>Corporate Events</h5>
+
+    <p>Conferences, meetings, and product launches.</p>
+
+ <Link
+  to="/CorporateEvents"
+  className="btn btn-outline-warning mt-3"
+>
+  Explore Service →
+</Link>
+  </div>
+</div>
+
+     {/* Wedding */}
+<div className="col-12 col-md-4">
+  <div className="service-box animate-card delay-1">
+    <div className="service-icon">💍</div>
+    <h5>Weddings</h5>
+    <p>Elegant wedding planning tailored to your vision.</p>
+
+   <Link to="/weddings" className="btn btn-outline-warning">
+  More Details
+</Link>
+  </div>
+</div>
+
+{/* Social Events */}
+<div className="col-12 col-md-4">
+  <div className="service-box animate-card delay-2">
+    <div className="service-icon">🎉</div>
+    <h5>Social Events</h5>
+    <p>Birthdays, parties, and private celebrations.</p>
+
+    <Link to="/SocialEvents" className="btn btn-outline-warning">
+  More Details
+</Link>
+  </div>
+</div>
+
+{/* Home Baking */}
+<div className="col-12 col-md-4">
   <div className="service-box animate-card delay-3">
     <div className="service-icon">🎂</div>
     <h5>Hayal MomKing Home Baking</h5>
     <p>
-      Homemade delights crafted with care, offering a variety of cakes including 
-      <span className="cake-highlight"> cupcakes</span>, customized theme cakes, and more for every occasion.
+      Homemade delights crafted with care, offering a variety of cakes including
+      <span className="cake-highlight"> cupcakes</span>, customized theme cakes,
+      and more for every occasion.
     </p>
+
+   <Link
+  to="/Momking"
+  className="btn btn-outline-warning"
+>
+  More Details
+</Link>
   </div>
 </div>
 
-      <div className="col-12 col-md-4">
-        <div className="service-box animate-card delay-4">
-          <div className="service-icon">🥗</div>
-          <h5>Dietitian Consultation</h5>
-          <p>
-           <span className="mehandi-highlight">Personalized nutrition guidance</span> and healthy meal planning for your lifestyle.
-          </p>
-        </div>
-      </div>
+{/* Dietitian */}
+<div className="col-12 col-md-4">
+  <div className="service-box animate-card delay-4">
+    <div className="service-icon">🥗</div>
+    <h5>Dietitian Consultation</h5>
+    <p>
+      <span className="mehandi-highlight">Personalized nutrition guidance</span>
+      {" "}and healthy meal planning for your lifestyle.
+    </p>
 
-      <div className="col-12 col-md-4">
+   <Link
+  to="/Dietitian"
+  className="btn btn-outline-warning"
+>
+  More Details
+</Link>
+  </div>
+</div>
+
+{/* Mehandi */}
+<div className="col-12 col-md-4">
   <div className="service-box animate-card delay-5">
     <div className="service-icon">🖌️</div>
     <h5>Mehandi Arts</h5>
     <p>
-      <span className="mehandi-highlight">Professional mehandi artist</span> creating elegant and intricate designs
-      for weddings, engagements, and special occasions.
+      <span className="mehandi-highlight">Professional mehandi artist</span>
+      {" "}creating elegant and intricate designs for weddings, engagements,
+      and special occasions.
     </p>
+
+      <Link
+  to="/Mehandi"
+  className="btn btn-outline-warning"
+>
+  More Details
+</Link>
   </div>
 </div>
 
-    </div>
-
-    {/* ROW 3 */}
-    <div className="row g-4 mt-3 justify-content-center">
-
-      <div className="col-12 col-md-4">
+{/* Food Distribution */}
+<div className="col-12 col-md-4">
   <div className="service-box animate-card delay-6">
     <div className="service-icon">🍱</div>
     <h5>Premium Food Distribution</h5>
@@ -168,14 +205,18 @@ export default function Home() {
       to ensure your health goals are on track.
     </p>
 
-    {/* HIGHLIGHT */}
     <p className="delivery-highlight">
       🚚 Home Delivery Available
     </p>
-  </div>
-</div>
 
-    </div>
+   <Link
+  to="/FoodDistribution"
+  className="btn btn-outline-warning"
+>
+  More Details
+</Link>
+  </div>
+</div>    </div>
 
   </div>
 </section>

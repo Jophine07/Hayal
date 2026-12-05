@@ -1,0 +1,266 @@
+
+/* ================= HERO ================= */
+
+.food-hero {
+  position: relative;
+  min-height: 85vh;
+  background-color: #303d26;
+  background-image: url("../../public/food-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.food-hero-overlay {
+  width: 100%;
+  min-height: 85vh;
+  background: linear-gradient(
+    rgba(20, 30, 15, 0.45),
+    rgba(20, 30, 15, 0.80)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 20px;
+}
+
+.food-hero-title {
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.food-hero-subtitle {
+  font-size: 1.2rem;
+  max-width: 750px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.food-back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 10;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.food-back-btn:hover {
+  background: white;
+  color: #556b2f;
+}
+
+/* ================= BUTTONS ================= */
+
+.food-btn {
+  background: #d4af37;
+  color: #26351b;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.food-btn:hover {
+  background: #556b2f;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(85, 107, 47, 0.3);
+}
+
+/* ================= DELIVERY BADGE ================= */
+
+.food-delivery-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 25px;
+  border-radius: 30px;
+  color: #f7d774;
+  font-size: 1rem;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+/* ================= ABOUT ================= */
+
+.about-food {
+  background: #fffdf5;
+}
+
+.about-food img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.food-section-heading {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  color: #556b2f;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.food-section-text {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.9;
+}
+
+/* ================= SERVICES ================= */
+
+.food-services {
+  background: #f0f4e8;
+}
+
+.food-card {
+  background: #ffffff;
+  height: 100%;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #dce5d0;
+  box-shadow: 0 5px 20px rgba(85, 107, 47, 0.08);
+  transition: all 0.35s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  box-shadow: 0 15px 35px rgba(85, 107, 47, 0.18);
+}
+
+.food-service-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.food-card:hover .food-service-icon {
+  transform: scale(1.15);
+}
+
+.food-card h4 {
+  color: #556b2f;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.food-card p {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* ================= HOW IT WORKS ================= */
+
+.food-process {
+  background: #fffdf5;
+}
+
+.food-step-number {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #788f4d
+  );
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 20px rgba(85, 107, 47, 0.2);
+}
+
+.food-process h5 {
+  color: #556b2f;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.food-process p {
+  color: #777;
+  line-height: 1.7;
+}
+
+/* ================= CTA ================= */
+
+.food-cta {
+  background: linear-gradient(
+    135deg,
+    #26351b,
+    #556b2f
+  );
+  color: white;
+}
+
+.food-cta h2 {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.food-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.food-cta .btn-outline-light {
+  border-radius: 30px;
+  padding: 12px 25px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .food-hero,
+  .food-hero-overlay {
+    min-height: 75vh;
+  }
+
+  .food-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .food-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .food-section-heading {
+    font-size: 2rem;
+  }
+
+  .food-back-btn {
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    padding: 9px 15px;
+  }
+
+  .food-cta h2 {
+    font-size: 1.8rem;
+  }
+
+}

@@ -1,0 +1,185 @@
+
+/* ================= HERO ================= */
+
+.mehandi-hero {
+  position: relative;
+  min-height: 85vh;
+  background-color: #4a241c;
+  background-image: url("../../public/mehandi-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mehandi-hero-overlay {
+  width: 100%;
+  min-height: 85vh;
+  background: linear-gradient(
+    rgba(45, 15, 10, 0.40),
+    rgba(45, 15, 10, 0.75)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 20px;
+}
+
+.mehandi-hero-title {
+  font-family: Georgia, serif;
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.mehandi-hero-subtitle {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.mehandi-back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 10;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.mehandi-back-btn:hover {
+  background: white;
+  color: #722f37;
+}
+
+/* ================= BUTTONS ================= */
+
+.mehandi-btn {
+  background: #d4af37;
+  color: #4a241c;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.mehandi-btn:hover {
+  background: #722f37;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(114, 47, 55, 0.3);
+}
+
+/* ================= ABOUT ================= */
+
+.about-mehandi {
+  background: #fffaf0;
+}
+
+.about-mehandi img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.mehandi-section-heading {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  color: #722f37;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.mehandi-section-text {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.9;
+}
+
+/* ================= SERVICES ================= */
+
+.mehandi-services {
+  background: #f7ece3;
+}
+
+.mehandi-card {
+  background: #ffffff;
+  height: 100%;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #ead6c5;
+  box-shadow: 0 5px 20px rgba(114, 47, 55, 0.08);
+  transition: all 0.35s ease;
+}
+
+.mehandi-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  box-shadow: 0 15px 35px rgba(114, 47, 55, 0.18);
+}
+
+.mehandi-service-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.mehandi-card:hover .mehandi-service-icon {
+  transform: scale(1.15);
+}
+
+.mehandi-card h4 {
+  font-family: Georgia, serif;
+  color: #722f37;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.mehandi-card p {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .mehandi-hero,
+  .mehandi-hero-overlay {
+    min-height: 75vh;
+  }
+
+  .mehandi-hero-title {
+    font-size: 3rem;
+  }
+
+  .mehandi-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .mehandi-section-heading {
+    font-size: 2rem;
+  }
+
+  .mehandi-back-btn {
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    padding: 9px 15px;
+  }
+}
