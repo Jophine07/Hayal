@@ -9,10 +9,13 @@ import Momking from "./components/Momking";
 import Dietitian from "./components/Dietitian";
 import Mehandi from "./components/Mehandi";
 import FoodDistribution from "./components/FoodDistribution";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <HashRouter>
+            <ScrollToTop/>
+
       <Routes>
         <Route path="/" element={<Home/>} />
         <Route path="/events" element={<Events />} />
