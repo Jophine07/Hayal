@@ -1,15 +1,21 @@
 {
   "files": {
-    "main.css": "/static/css/main.9f155138.css",
-    "main.js": "/static/js/main.2e3e1ebe.js",
+    "main.css": "/static/css/main.156d5e30.css",
+    "main.js": "/static/js/main.0c8a2f6d.js",
     "static/js/453.f5371958.chunk.js": "/static/js/453.f5371958.chunk.js",
+    "static/media/weddings.png": "/static/media/weddings.db11c97eed68ade64f1b.png",
+    "static/media/baking-hero.png": "/static/media/baking-hero.e44817b5959f47d8072a.png",
+    "static/media/food-hero.png": "/static/media/food-hero.b29b63c15c46f6a013e5.png",
+    "static/media/social-hero.png": "/static/media/social-hero.ae1d3ebd9fed1f0ca2d0.png",
+    "static/media/mehandi-hero.png": "/static/media/mehandi-hero.cfcd34abbe73d2cf66b6.png",
+    "static/media/dietitian-hero.png": "/static/media/dietitian-hero.c716a793d6a5613d7dea.png",
     "index.html": "/index.html",
-    "main.9f155138.css.map": "/static/css/main.9f155138.css.map",
-    "main.2e3e1ebe.js.map": "/static/js/main.2e3e1ebe.js.map",
+    "main.156d5e30.css.map": "/static/css/main.156d5e30.css.map",
+    "main.0c8a2f6d.js.map": "/static/js/main.0c8a2f6d.js.map",
     "453.f5371958.chunk.js.map": "/static/js/453.f5371958.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.9f155138.css",
-    "static/js/main.2e3e1ebe.js"
+    "static/css/main.156d5e30.css",
+    "static/js/main.0c8a2f6d.js"
   ]
 }
